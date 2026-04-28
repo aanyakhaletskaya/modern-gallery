@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MODERN·VIEW - Выставка | Анна Соколова. Город и люди</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="images/icon_logo_2.jpg">
+</head>
+<body class="exhibition-detail-page">
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/logo.svg" alt="MODERN·VIEW" class="logo-img">
+                </a>
+            </div>
+            
+            <!-- Десктопная навигация -->
+            <div class="nav-desktop">
+                <div class="nav-center">
+                    <a href="about.html" class="nav-link">О НАС</a>
+                    <a href="exhibitions.html" class="nav-link">ВЫСТАВКИ</a>
+                    <a href="#" class="nav-link">ХУДОЖНИКИ</a>
+                    <a href="#" class="nav-link">РАБОТЫ</a>
+                    <a href="#contacts" class="nav-link">КОНТАКТЫ</a>
+                </div>
+                <div class="nav-right">
+                    <a href="#" class="nav-link">ВОЙТИ</a>
+                    <a href="cart.html" class="nav-link">КОРЗИНА</a>
+                </div>
+            </div>
+            
+            <!-- Бургер для мобильных -->
+            <button class="burger" aria-label="Меню">
+                <div class="burger-line"></div>
+                <div class="burger-line"></div>
+                <div class="burger-line"></div>
+            </button>
+        </div>
+    </header>
+
+    <!-- Мобильное меню -->
+    <div class="nav-mobile">
+        <div class="nav-mobile-group">
+            <a href="about.html" class="nav-mobile-link">О НАС</a>
+            <a href="exhibitions.html" class="nav-mobile-link">ВЫСТАВКИ</a>
+            <a href="#" class="nav-mobile-link">ХУДОЖНИКИ</a>
+            <a href="#" class="nav-mobile-link">РАБОТЫ</a>
+            <a href="#contacts" class="nav-mobile-link">КОНТАКТЫ</a>
+        </div>
+        <div class="nav-mobile-group">
+            <a href="#" class="nav-mobile-link">ВОЙТИ</a>
+            <a href="cart.html" class="nav-link">КОРЗИНА</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- ПРОМО-БЛОК СТРАНИЦЫ КАРТОЧКИ ВЫСТАВКИ -->
+        <section class="about-promo detail-promo">
+            <div class="container">
+                <div class="about-promo-content">
+                    <img src="images/exhibitions-promo-title.png" alt="Выставка" class="about-promo-title">
+                    
+                    <!-- КНОПКИ -->
+                    <div class="promo-buttons detail-buttons">
+                        <a href="#" class="btn-primary">ХУДОЖНИКИ</a>
+                        <a href="#" class="btn-secondary">КУПИТЬ БИЛЕТ</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="popular-exhibitions exhibitions-block">
+            <div class="container">
+                <div class="exhibitions-list">
+                    
+                    <!-- КАРТОЧКА 1 -->
+                    <div class="exhibition-card-about">
+                        <div class="exhibition-card-image">
+                            <img src="images/exhibition-about-1.jpg" alt="Выставка Анна Соколова" class="exhibition-card-img">
+                        </div>
+                        <div class="exhibition-card-info">
+                            <h3 class="exhibition-card-title">“Анна Соколова. Город<br> и люди”</h3>
+                            <p class="exhibition-card-dates">12.03 – 20.04.2026<br>1 художник<br>Персональная выставка читинской <br>художницы. Городской пейзаж<br> в современной живописи.</p>
+                            <div class="exhibition-card-footer">
+                                <span class="exhibition-reviews">245 отзывов</span>
+                                <a href="exhibition-detail.html" class="exhibition-details-btn">В КОРЗИНУ</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ЗАГОЛОВОК-КАРТИНКА ПОСЛЕ КАРТОЧКИ (как "ТЕКУЩИЕ ВЫСТАВКИ") -->
+        <section class="section-title detail-after-title">
+            <div class="container">
+                <img src="images/exhibition-detail-header.png" alt="ТЕКУЩИЕ ВЫСТАВКИ" class="section-title-image">
+            </div>
+        </section>
+
+        <!-- ОПИСАНИЕ ВЫСТАВКИ -->
+        <section class="detail-description-section">
+            <div class="container">
+                <div class="detail-full-description">
+                    <p class="description-text">Выставка «Город и люди» — это персональный проект читинской<br> художницы Анны Соколовой.<br> Анна работает в жанре городского пейзажа, исследуя, как меняется облик <br>города под влиянием времени, технологий и людей. В работах сочетаются<br> реализм и импрессионизм, а также элементы наивного искусства.</p>
+                    <p class="description-text">На выставке представлено 25 работ, созданных за последние 5 лет. Среди <br>них — знаменитые «Ночной трамвай», «Старый двор», «Утренний<br> проспект».</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ЗАГОЛОВОК-КАРТИНКА ХУДОЖНИКИ-УЧАСТНИКИ -->
+        <section class="section-title artists-title">
+            <div class="container">
+                <img src="images/artists-title.png" alt="ХУДОЖНИКИ-УЧАСТНИКИ" class="section-title-image">
+            </div>
+        </section>
+
+        <!-- КАРТОЧКИ ХУДОЖНИКОВ (КАК КАРТОЧКИ ВЫСТАВОК) -->
+        <section class="artists-list-section">
+            <div class="container">
+                <div class="artists-list">
+                    
+                    <!-- КАРТОЧКА 1 -->
+                    <div class="artist-card">
+                        <div class="artist-card-image">
+                            <img src="images/artist-1.jpg" alt="Анна Соколова" class="artist-card-img">
+                        </div>
+                        <div class="artist-card-info">
+                            <h3 class="artist-card-name">Анна Соколова</h3>
+                            <p class="artist-card-specialty">Живопись</p>
+                        </div>
+                    </div>
+
+                    <!-- КАРТОЧКА 2 -->
+                    <div class="artist-card">
+                        <div class="artist-card-image">
+                            <img src="images/artist-2.jpg" alt="Иван Петров" class="artist-card-img">
+                        </div>
+                        <div class="artist-card-info">
+                            <h3 class="artist-card-name">Иван Петров</h3>
+                            <p class="artist-card-specialty">Графика</p>
+                        </div>
+                    </div>
+
+                    <!-- КАРТОЧКА 3 - Мария Иванова -->
+                    <div class="artist-card card-third">
+                        <div class="artist-card-image">
+                            <img src="images/artist-3.jpg" alt="Мария Иванова" class="artist-card-img">
+                        </div>
+                        <div class="artist-card-info">
+                            <h3 class="artist-card-name">Мария Иванова</h3>
+                            <p class="artist-card-specialty">Скульптура</p>
+                        </div>
+                    </div>
+
+                    <!-- КАРТОЧКА 4 - Дмитрий Сидоров -->
+                    <div class="artist-card card-fourth">
+                        <div class="artist-card-image">
+                            <img src="images/artist-4.jpg" alt="Дмитрий Сидоров" class="artist-card-img">
+                        </div>
+                        <div class="artist-card-info">
+                            <h3 class="artist-card-name">Дмитрий Сидоров</h3>
+                            <p class="artist-card-specialty">Фотография</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ЗАГОЛОВОК-КАРТИНКА РАБОТЫ НА ВЫСТАВКЕ -->
+        <section class="section-title works-title">
+            <div class="container">
+                <img src="images/works-title.png" alt="РАБОТЫ НА ВЫСТАВКЕ" class="section-title-image">
+            </div>
+        </section>
+        <!-- БЛОК ПОПУЛЯРНЫЕ РАБОТЫ -->
+        <section class="popular-works">
+            <div class="work-block">
+            <div class="container">
+                <div class="works-list">
+                    
+                    <!-- КАРТОЧКА 1 -->
+                    <div class="work-card">
+                        <div class="work-image">
+                            <img src="images/work.jpg" alt="Город" class="work-img">
+                        </div>
+                        <div class="work-info">
+                            <div class="work-text">
+                                <h3 class="work-title">“Город”</h3>
+                            </div>
+                            <div class="work-bottom-row">
+                                <p class="work-year">2023г.</p>
+                                <div class="work-right">
+                                    <p class="work-price">25 000₽</p>
+                                    <a href="#" class="work-btn">КУПИТЬ</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- КАРТОЧКА 2 -->
+                    <div class="work-card">
+                        <div class="work-image">
+                            <img src="images/work2.jpg" alt="Весна" class="work-img">
+                        </div>
+                        <div class="work-info">
+                            <div class="work-text">
+                                <h3 class="work-title">“Ночной трамвай”</h3>
+                            </div>
+                            <div class="work-bottom-row">
+                                <p class="work-year">2024г.</p>
+                                <div class="work-right">
+                                    <p class="work-price">18 000₽</p>
+                                    <a href="#" class="work-btn">КУПИТЬ</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- КАРТОЧКА 3 -->
+                    <div class="work-card">
+                        <div class="work-image">
+                            <img src="images/work3.jpg" alt="Отражение" class="work-img">
+                        </div>
+                        <div class="work-info">
+                            <div class="work-text">
+                                <h3 class="work-title">“Старый двор”</h3>
+                            </div>
+                            <div class="work-bottom-row">
+                                <p class="work-year">2022г.</p>
+                                <div class="work-right">
+                                    <p class="work-price">32 000₽</p>
+                                    <a href="#" class="work-btn">КУПИТЬ</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            </div>
+        </section>
+        <!-- ЗАГОЛОВОК-КАРТИНКА ОТЗЫВЫ -->
+        <section class="section-title reviews-title">
+            <div class="container">
+                <img src="images/reviews-title.png" alt="ОТЗЫВЫ" class="section-title-image">
+            </div>
+        </section>
+        <!-- БЛОК ОТЗЫВОВ -->
+        <section class="reviews-section">
+            <div class="container">
+                <div class="reviews-grid">
+                    
+                    <!-- ОТЗЫВ 1 -->
+                    <div class="review-card">
+                        <div class="review-stars">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                        </div>
+                        <h3 class="review-name">Елена Иванова</h3>
+                        <p class="review-text">“Отличная выставка! Очень понравилась атмосфера. Работы Анны Соколовой впечатляют глубиной. Обязательно приду ещё раз!”</p>
+                    </div>
+
+                    <!-- ОТЗЫВ 2 -->
+                    <div class="review-card">
+                        <div class="review-stars">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star star-half">★</span>
+                        </div>
+                        <h3 class="review-name">Дмитрий Смирнов</h3>
+                        <p class="review-text">“Интересный взгляд на город. Особенно понравился 'Ночной трамвай'. Рекомендую всем любителям современного искусства.”</p>
+                    </div>
+
+                </div>
+
+                <!-- КНОПКА -->
+                <div class="reviews-button-wrapper">
+                    <a href="#" class="reviews-btn">НАПИСАТЬ ОТЗЫВ</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- БЛОК РАССЫЛКА -->
+<section class="section-title newsletter-title">
+    <div class="container">
+        <img src="images/newsletter-title.png" alt="РАССЫЛКА" class="section-title-image">
+    </div>
+</section>
+
+<section class="newsletter">
+    <div class="container">
+        <div class="newsletter-content">
+            <p class="newsletter-subtitle">Будьте в курсе новых выставок, мероприятий<br>и акций</p>
+            <div class="newsletter-form">
+                <input type="email" class="newsletter-input" placeholder="your@email.com">
+                <button class="newsletter-btn">ПОДПИСАТЬСЯ</button>
+            </div>
+        </div>
+    </div>
+</section>
+                
+    </main>
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer" id="contacts">
+        <div class="container">
+            <div class="footer-wrapper">
+                <div class="footer-left">
+                    <img src="images/logo.svg" alt="MODERN·VIEW" class="footer-logo">
+                    <div class="footer-contacts">
+                        <p class="footer-hours">Мы работаем с 10:00 до 20:00</p>
+                        <p class="footer-phone">+7 (999) 123-45-67</p>
+                    </div>
+                    <div class="footer-social">
+                        <a href="#" class="social-link">
+                            <img src="images/icon-instagram.svg" alt="Instagram" class="social-icon">
+                        </a>
+                        <a href="#" class="social-link">
+                            <img src="images/icon-telegram.svg" alt="Telegram" class="social-icon">
+                        </a>
+                        <a href="#" class="social-link">
+                            <img src="images/icon-vk.svg" alt="VK" class="social-icon">
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-nav">
+                    <div class="footer-nav-center">
+                        <a href="about.html" class="footer-nav-link">О НАС</a>
+                        <a href="exhibitions.html" class="nav-link">ВЫСТАВКИ</a>
+                        <a href="#" class="footer-nav-link">ХУДОЖНИКИ</a>
+                        <a href="#" class="footer-nav-link">РАБОТЫ</a>
+                        <a href="#contacts" class="footer-nav-link">КОНТАКТЫ</a>
+                    </div>
+                    <div class="footer-nav-right">
+                        <a href="#" class="footer-nav-link">ВОЙТИ</a>
+                        <a href="cart.html" class="nav-link">КОРЗИНА</a>
+                    </div>
+                </div>
+                
+                <div class="footer-right">
+                    <img src="images/gallery-text.png" alt="ГАЛЕРЕЯ СОВРЕМЕННОГО ИСКУССТВА" class="footer-gallery-text">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- КНОПКА НАВЕРХ -->
+    <button id="goTopBtn" class="go-top-btn">↑</button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
